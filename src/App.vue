@@ -33,9 +33,6 @@ const books = [
         </li>
       </ul>
     </article>
-    <footer>
-      <small>✺</small>
-    </footer>
   </main>
 </template>
 
@@ -44,19 +41,18 @@ main {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
 }
 
 .ct {
   margin: 0 auto;
-  padding: 0.6em 1.6em;
+  padding: 2em 1.6em;
   max-width: 52ch;
   position: relative;
   z-index: 1;
 }
 
 .ct > * {
-  margin: 1rem 0 0;
+  margin: 0.3rem 0 0;
 }
 
 .h a:focus,
@@ -65,21 +61,17 @@ main {
 }
 
 header {
-  margin-bottom: 1.5em;
-}
-
-footer {
-  padding: 1em 0;
+  margin-bottom: 0.5em;
 }
 
 ul {
   list-style: none;
   padding: 0;
-  margin: 0 0 2em 0;
+  margin: 0 0 0.5em 0;
 }
 
 li {
-  margin: 0.6rem 0;
+  margin: 1.6rem 0;
   position: relative;
 }
 

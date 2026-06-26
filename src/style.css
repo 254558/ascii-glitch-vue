@@ -14,7 +14,7 @@ html {
 }
 body {
   background: var(--color-bg);
-  font: 14px/1.45 "Courier New", ui-monospace, monospace;
+  font: 28px/1.8 "Courier New", ui-monospace, monospace;
   letter-spacing: 0.01em;
 }
 body,
