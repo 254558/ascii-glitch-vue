@@ -2,15 +2,30 @@
 import ASCIIGlitchLink from './components/ASCIIGlitchLink.vue'
 
 const books = [
-  { ariaLabel: 'Roadside Picnic — Arkady & Boris Strugatsky', text: 'Roadside Picnic — Arkady & Boris Strugatsky' },
-  { ariaLabel: 'The City & the City — China Miéville', text: 'The City & the City — China Miéville' },
-  { ariaLabel: 'Parable of the Sower — Octavia E. Butler', text: 'Parable of the Sower — Octavia E. Butler' },
-  { ariaLabel: 'The Fifth Head of Cerberus — Gene Wolfe', text: 'The Fifth Head of Cerberus — Gene Wolfe' },
-  { ariaLabel: 'Riddley Walker — Russell Hoban', text: 'Riddley Walker — Russell Hoban' },
-  { ariaLabel: "His Master's Voice — Stanisław Lem", text: "His Master's Voice — Stanisław Lem" },
-  { ariaLabel: 'The Left Hand of Darkness — Ursula K. Le Guin', text: 'The Left Hand of Darkness — Ursula K. Le Guin' },
-  { ariaLabel: 'The Three Stigmata of Palmer Eldritch — Philip K. Dick', text: 'The Three Stigmata of Palmer Eldritch — Philip K. Dick' },
-  { ariaLabel: 'Stars in My Pocket Like Grains of Sand — Samuel R. Delany', text: 'Stars in My Pocket Like Grains of Sand — Samuel R. Delany' },
+  // Query 当前 token 的表示，Key/Value 是所有 token 的索引和内容
+  { ariaLabel: 'Query represents the current token. Key and Value index all tokens.', text: 'Query represents the current token. Key and Value index all tokens.' },
+  // 点积衡量方向一致性，对齐的向量点积更大
+  { ariaLabel: 'Dot product measures alignment. Aligned vectors produce larger values.', text: 'Dot product measures alignment. Aligned vectors produce larger values.' },
+  // softmax 将点积转为概率分布，大的放大、小的压缩
+  { ariaLabel: 'Softmax turns dot products into probabilities. It amplifies big values, shrinks small ones.', text: 'Softmax turns dot products into probabilities. It amplifies big values, shrinks small ones.' },
+  // 除以根号 d_k 防止高维点积过大导致梯度消失
+  { ariaLabel: 'Dividing by sqrt(d_k) prevents large dot products in high dimensions.', text: 'Dividing by sqrt(d_k) prevents large dot products in high dimensions.' },
+  // 多头注意力在不同子空间学习不同模式
+  { ariaLabel: 'Multi-head attention learns different patterns in different subspaces.', text: 'Multi-head attention learns different patterns in different subspaces.' },
+  // 自注意力 QKV 同源，交叉注意力 Q 来自 decoder、KV 来自 encoder
+  { ariaLabel: 'Self-attention: QKV from same source. Cross-attention: Q from decoder, KV from encoder.', text: 'Self-attention: QKV from same source. Cross-attention: Q from decoder, KV from encoder.' },
+  // 输入 → 线性层得 QKV → 点积 → 缩放 → softmax → 加权求和
+  { ariaLabel: 'Input → linear layers → QKV → dot product → scale → softmax → weighted sum.', text: 'Input → linear layers → QKV → dot product → scale → softmax → weighted sum.' },
+  // 因果 mask 是上三角矩阵，token 只能看到自己和前面
+  { ariaLabel: 'Causal mask is upper triangular. Tokens only see themselves and prior tokens.', text: 'Causal mask is upper triangular. Tokens only see themselves and prior tokens.' },
+  // 位置编码通过加向量注入位置信息，常用正弦函数或 RoPE
+  { ariaLabel: 'Positional encoding adds position vectors. Sinusoidal functions or RoPE are common.', text: 'Positional encoding adds position vectors. Sinusoidal functions or RoPE are common.' },
+  // 标准注意力 O(n²d)，时间和空间随序列长度平方增长
+  { ariaLabel: 'Standard attention is O(n²d). Time and space grow quadratically with sequence length.', text: 'Standard attention is O(n²d). Time and space grow quadratically with sequence length.' },
+  // Q 和 K 维度必须一致才能点积，V 可以不同
+  { ariaLabel: 'Q and K must share dimensions for dot product. V can differ.', text: 'Q and K must share dimensions for dot product. V can differ.' },
+  // 权重表示关注程度，Value 是每个位置的实际内容
+  { ariaLabel: 'Weights show attention level. Values carry the actual content.', text: 'Weights show attention level. Values carry the actual content.' },
 ]
 
 	</script>
@@ -44,7 +59,7 @@ main {
 }
 
 .ct {
-  margin: 0 auto;
+  margin: 0 0 0 3em;
   padding: 2em 1.6em;
   max-width: 52ch;
   position: relative;

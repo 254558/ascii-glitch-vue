@@ -14,8 +14,9 @@ html {
 }
 body {
   background: var(--color-bg);
-  font: 28px/1.8 "Courier New", ui-monospace, monospace;
+  font: 20px/1.8 "Courier New", ui-monospace, monospace;
   letter-spacing: 0.01em;
+  overflow: hidden;
 }
 body,
 a {
