@@ -1,0 +1,44 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-style: normal;
+}
+html {
+  --color-bg: #121211;
+  --color-text: #f9f9f7;
+  --color-muted: #bdbdbd;
+  --u-thickness: 1.1px;
+  --u-spacing: 0.4rem;
+  --u-offset: 0.2rem;
+}
+body {
+  background: var(--color-bg);
+  font: 14px/1.45 "Courier New", ui-monospace, monospace;
+  letter-spacing: 0.01em;
+}
+body,
+a {
+  color: var(--color-text);
+}
+::selection {
+  background: var(--color-text);
+  color: var(--color-bg);
+}
+
+/* Active ascii anim on link */
+a.as {
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Disable text selection during ASCII animation */
+a.as::selection {
+  background: transparent;
+}
+
+/* hover state for links with ASCII animation */
+a.as:hover {
+  position: relative;
+  cursor: pointer;
+}
