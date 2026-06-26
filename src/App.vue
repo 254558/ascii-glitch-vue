@@ -13,20 +13,11 @@ const books = [
   { ariaLabel: 'Stars in My Pocket Like Grains of Sand — Samuel R. Delany', text: 'Stars in My Pocket Like Grains of Sand — Samuel R. Delany' },
 ]
 
-const folioHref = 'https://bastiencornier.com'
-const folioLabel = 'Bastien Cornier - Creative developer based in Lyon, France'
-</script>
+	</script>
 
 <template>
   <main id="main">
     <header class="h">
-      <h1 class="so">ASCII Glitch Ripple Hover Effect Experiment of Bastien Cornier - Creative developer based in Lyon, France</h1>
-      <small aria-label="temporary folio">
-        ASCII Glitch Ripple hover effect research for
-        <ASCIIGlitchLink :href="folioHref" :aria-label="folioLabel" :dur="1000" :spread="1">
-          my tiny folio
-        </ASCIIGlitchLink>
-      </small>
     </header>
     <article class="ct">
       <ul class="pt">
@@ -68,28 +59,6 @@ main {
   margin: 1rem 0 0;
 }
 
-.h a::after {
-  content: "";
-  position: absolute;
-  bottom: calc(-1.1 * var(--u-offset));
-  left: 0;
-  right: 0;
-  height: var(--u-thickness);
-  background: repeating-linear-gradient(
-    to right,
-    var(--color-muted) 0,
-    var(--color-muted) 2px,
-    transparent 2px,
-    transparent var(--u-spacing)
-  );
-  transition: background 0.3s ease-out;
-  opacity: 0.75;
-}
-.h a:hover::after {
-  background: var(--color-muted);
-  height: calc(var(--u-thickness) * 0.5);
-}
-
 .h a:focus,
 .h a:hover {
   text-decoration: none;
@@ -101,27 +70,6 @@ header {
 
 footer {
   padding: 1em 0;
-}
-
-small {
-  color: var(--color-muted);
-  font-size: 0.8em;
-  display: block;
-  margin-top: 1.5em;
-  text-align: center;
-}
-
-/* sr-only */
-.so {
-  position: absolute;
-  display: block;
-  width: 1px;
-  height: 1px;
-  margin: -1px;
-  border: 0;
-  padding: 0;
-  white-space: nowrap;
-  overflow: hidden;
 }
 
 ul {
